@@ -6102,6 +6102,41 @@
         }
       ]
     },
+    "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae": {
+      "level": 6,
+      "explainer": "multi-scale-climate-simulation-engines",
+      "explainer_text": {
+        "headline": "AI downscalers turn coarse global physics into detail down to city blocks.",
+        "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
+      },
+      "description": [
+        "Multi-scale climate engines integrate traditional Earth system models with machine-learning emulators, cloud-native data stores, and GPU acceleration. They resolve processes from global circulation down to city blocks by assimilating diverse real-time datasets. AI downscalers bridge coarse-grid physics with sub-kilometer impacts, enabling simulations of compound events under various emissions scenarios.",
+        "These digital twins are deployed by infrastructure owners, insurers, and governments to stress-test assets, evaluate adaptation investments, and streamline permitting. Utilities model wildfire risk and grid performance, ports analyze storm surge upgrades, and agricultural groups run crop-yield scenarios. Cloud-based models facilitate collaboration and version control for scenario assumptions.",
+        "While TRL 6, these engines democratize supercomputing-level insights. Challenges include harmonizing proprietary data, validating AI surrogates, and ensuring regulatory trust. Growing public investment, such as Destination Earth and Google's Earth Engine, signals their increasing importance as core planning infrastructure for mitigation and adaptation."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1999-03",
+          "event": "ECMWF scientists tested NeuroFlux, a neural-network longwave radiation scheme, inside the ECMWF atmospheric model, in climate simulations and ten-day forecasts. Journal paper 1998; only the 1999 memo was opened.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ecmwf.int/en/elibrary/73993-use-neural-network-based-longwave-radiative-transfer-scheme-ecmwfatmospheric",
+            "title": "Use of a neural network-based longwave radiative transfer scheme in the ECMWF atmospheric model"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-06-10",
+          "event": "Destination Earth ended its implementation phase with a launch event at LUMI. The Climate DT had produced prototype multi-decadal 5 km climate projections, and the Extremes DT had run regularly since December 2023.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ecmwf.int/node/29081",
+            "title": "Destination Earth Phase II launch at LUMI"
+          }
+        }
+      ]
+    },
     "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
       "level": 7,
       "explainer": "participatory-planning-platforms",
@@ -6660,42 +6695,6 @@
         }
       ]
     },
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
-    "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae": {
-      "level": 6,
-      "explainer": "multi-scale-climate-simulation-engines",
-      "explainer_text": {
-        "headline": "AI downscalers turn coarse global physics into detail down to city blocks.",
-        "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
-      },
-      "description": [
-        "Multi-scale climate engines integrate traditional Earth system models with machine-learning emulators, cloud-native data stores, and GPU acceleration. They resolve processes from global circulation down to city blocks by assimilating diverse real-time datasets. AI downscalers bridge coarse-grid physics with sub-kilometer impacts, enabling simulations of compound events under various emissions scenarios.",
-        "These digital twins are deployed by infrastructure owners, insurers, and governments to stress-test assets, evaluate adaptation investments, and streamline permitting. Utilities model wildfire risk and grid performance, ports analyze storm surge upgrades, and agricultural groups run crop-yield scenarios. Cloud-based models facilitate collaboration and version control for scenario assumptions.",
-        "While TRL 6, these engines democratize supercomputing-level insights. Challenges include harmonizing proprietary data, validating AI surrogates, and ensuring regulatory trust. Growing public investment, such as Destination Earth and Google's Earth Engine, signals their increasing importance as core planning infrastructure for mitigation and adaptation."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1999-03",
-          "event": "ECMWF scientists tested NeuroFlux, a neural-network longwave radiation scheme, inside the ECMWF atmospheric model, in climate simulations and ten-day forecasts. Journal paper 1998; only the 1999 memo was opened.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ecmwf.int/en/elibrary/73993-use-neural-network-based-longwave-radiative-transfer-scheme-ecmwfatmospheric",
-            "title": "Use of a neural network-based longwave radiative transfer scheme in the ECMWF atmospheric model"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2024-06-10",
-          "event": "Destination Earth ended its implementation phase with a launch event at LUMI. The Climate DT had produced prototype multi-decadal 5 km climate projections, and the Extremes DT had run regularly since December 2023.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ecmwf.int/node/29081",
-            "title": "Destination Earth Phase II launch at LUMI"
-          }
-        }
-      ]
-    },
     "tech:emotional-contagion-models-373d8489-7d93-4dc4-b5cb-80ef333b0770": {
       "level": 4,
       "explainer": "emotional-contagion-models",
@@ -6751,114 +6750,8 @@
         }
       ]
     },
-    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
-      "level": 7,
-      "explainer": "multimodal-emotion-ai",
-      "explainer_text": {
-        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
-        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
-      },
-      "description": [
-        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
-        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
-        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
-            "title": "Albert Mehrabian"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995",
-          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
-            "title": "TR#321: Affective Computing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998-04",
-          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/2861469.htm",
-            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
-          "confidence": "low",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
-            "title": "Multimodal Affect Recognition in Learning Environments"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2009",
-          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
-          "confidence": "high",
-          "source": {
-            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
-            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2019-01",
-          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
-            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
-        },
-        {
-          "year": 2022,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
-        },
-        {
-          "year": 2023,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
-        }
-      ]
-    },
     "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
+    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
     "tech:crowd-affect-management-platforms-56daadfa-a2fb-457e-b56d-3f3daa979def": {
       "level": 7,
       "explainer": "crowd-affect-management-platforms",
@@ -7003,6 +6896,113 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-115"
+        }
+      ]
+    },
+    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
+      "level": 7,
+      "explainer": "multimodal-emotion-ai",
+      "explainer_text": {
+        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
+        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
+      },
+      "description": [
+        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
+        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
+        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1967",
+          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
+            "title": "Albert Mehrabian"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1995",
+          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
+            "title": "TR#321: Affective Computing"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1998-04",
+          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/2861469.htm",
+            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2005",
+          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
+          "confidence": "low",
+          "source": {
+            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
+            "title": "Multimodal Affect Recognition in Learning Environments"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2009",
+          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
+          "confidence": "high",
+          "source": {
+            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
+            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2019-01",
+          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
+            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Simulating Empathy and Emotion",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
+        },
+        {
+          "year": 2022,
+          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Simulating Empathy and Emotion",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
+        },
+        {
+          "year": 2023,
+          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Simulating Empathy and Emotion",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
         }
       ]
     },
