@@ -6660,6 +6660,42 @@
         }
       ]
     },
+    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
+    "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae": {
+      "level": 6,
+      "explainer": "multi-scale-climate-simulation-engines",
+      "explainer_text": {
+        "headline": "AI downscalers turn coarse global physics into detail down to city blocks.",
+        "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
+      },
+      "description": [
+        "Multi-scale climate engines integrate traditional Earth system models with machine-learning emulators, cloud-native data stores, and GPU acceleration. They resolve processes from global circulation down to city blocks by assimilating diverse real-time datasets. AI downscalers bridge coarse-grid physics with sub-kilometer impacts, enabling simulations of compound events under various emissions scenarios.",
+        "These digital twins are deployed by infrastructure owners, insurers, and governments to stress-test assets, evaluate adaptation investments, and streamline permitting. Utilities model wildfire risk and grid performance, ports analyze storm surge upgrades, and agricultural groups run crop-yield scenarios. Cloud-based models facilitate collaboration and version control for scenario assumptions.",
+        "While TRL 6, these engines democratize supercomputing-level insights. Challenges include harmonizing proprietary data, validating AI surrogates, and ensuring regulatory trust. Growing public investment, such as Destination Earth and Google's Earth Engine, signals their increasing importance as core planning infrastructure for mitigation and adaptation."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1999-03",
+          "event": "ECMWF scientists tested NeuroFlux, a neural-network longwave radiation scheme, inside the ECMWF atmospheric model, in climate simulations and ten-day forecasts. Journal paper 1998; only the 1999 memo was opened.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ecmwf.int/en/elibrary/73993-use-neural-network-based-longwave-radiative-transfer-scheme-ecmwfatmospheric",
+            "title": "Use of a neural network-based longwave radiative transfer scheme in the ECMWF atmospheric model"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-06-10",
+          "event": "Destination Earth ended its implementation phase with a launch event at LUMI. The Climate DT had produced prototype multi-decadal 5 km climate projections, and the Extremes DT had run regularly since December 2023.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ecmwf.int/node/29081",
+            "title": "Destination Earth Phase II launch at LUMI"
+          }
+        }
+      ]
+    },
     "tech:emotional-contagion-models-373d8489-7d93-4dc4-b5cb-80ef333b0770": {
       "level": 4,
       "explainer": "emotional-contagion-models",
@@ -6715,9 +6751,6 @@
         }
       ]
     },
-    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
-    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
     "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
       "level": 7,
       "explainer": "multimodal-emotion-ai",
@@ -6825,41 +6858,7 @@
         }
       ]
     },
-    "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae": {
-      "level": 6,
-      "explainer": "multi-scale-climate-simulation-engines",
-      "explainer_text": {
-        "headline": "AI downscalers turn coarse global physics into detail down to city blocks.",
-        "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
-      },
-      "description": [
-        "Multi-scale climate engines integrate traditional Earth system models with machine-learning emulators, cloud-native data stores, and GPU acceleration. They resolve processes from global circulation down to city blocks by assimilating diverse real-time datasets. AI downscalers bridge coarse-grid physics with sub-kilometer impacts, enabling simulations of compound events under various emissions scenarios.",
-        "These digital twins are deployed by infrastructure owners, insurers, and governments to stress-test assets, evaluate adaptation investments, and streamline permitting. Utilities model wildfire risk and grid performance, ports analyze storm surge upgrades, and agricultural groups run crop-yield scenarios. Cloud-based models facilitate collaboration and version control for scenario assumptions.",
-        "While TRL 6, these engines democratize supercomputing-level insights. Challenges include harmonizing proprietary data, validating AI surrogates, and ensuring regulatory trust. Growing public investment, such as Destination Earth and Google's Earth Engine, signals their increasing importance as core planning infrastructure for mitigation and adaptation."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1999-03",
-          "event": "ECMWF scientists tested NeuroFlux, a neural-network longwave radiation scheme, inside the ECMWF atmospheric model, in climate simulations and ten-day forecasts. Journal paper 1998; only the 1999 memo was opened.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ecmwf.int/en/elibrary/73993-use-neural-network-based-longwave-radiative-transfer-scheme-ecmwfatmospheric",
-            "title": "Use of a neural network-based longwave radiative transfer scheme in the ECMWF atmospheric model"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2024-06-10",
-          "event": "Destination Earth ended its implementation phase with a launch event at LUMI. The Climate DT had produced prototype multi-decadal 5 km climate projections, and the Extremes DT had run regularly since December 2023.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ecmwf.int/node/29081",
-            "title": "Destination Earth Phase II launch at LUMI"
-          }
-        }
-      ]
-    },
+    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
     "tech:crowd-affect-management-platforms-56daadfa-a2fb-457e-b56d-3f3daa979def": {
       "level": 7,
       "explainer": "crowd-affect-management-platforms",
@@ -7006,7 +7005,8 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-115"
         }
       ]
-    }
+    },
+    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {}
   },
   "compare_family": "Places with limits",
   "compare_peers": [
