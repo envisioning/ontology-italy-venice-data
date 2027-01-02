@@ -434,7 +434,118 @@
         ]
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "ply-comune-venezia",
+        "kind": "offered_by",
+        "from": "off-contributo-accesso"
+      },
+      {
+        "to": "cust-day-trippers",
+        "kind": "affects",
+        "from": "off-contributo-accesso"
+      },
+      {
+        "to": "ch-cda-portal",
+        "kind": "sells_through",
+        "from": "off-contributo-accesso"
+      },
+      {
+        "to": "ply-port-authority",
+        "kind": "offered_by",
+        "from": "off-marghera-cruise-terminal"
+      },
+      {
+        "to": "ctx-carrying-capacity",
+        "kind": "constrained_by",
+        "from": "off-public-water-transit"
+      },
+      {
+        "to": "res-venetian-lagoon",
+        "kind": "affects",
+        "from": "proc-lagoon-dredging"
+      },
+      {
+        "to": "off-marghera-cruise-terminal",
+        "kind": "affects",
+        "from": "proc-lagoon-dredging"
+      },
+      {
+        "to": "ply-comune-venezia",
+        "kind": "offered_by",
+        "from": "ch-cda-portal"
+      },
+      {
+        "to": "cust-day-trippers",
+        "kind": "serves",
+        "from": "ch-cda-portal"
+      },
+      {
+        "to": "cust-overnight-tourists",
+        "kind": "serves",
+        "from": "ch-short-term-rentals"
+      },
+      {
+        "to": "ply-comune-venezia",
+        "kind": "constrained_by",
+        "from": "ch-short-term-rentals"
+      },
+      {
+        "to": "res-housing-stock",
+        "kind": "uses",
+        "from": "ch-short-term-rentals"
+      },
+      {
+        "to": "res-mose-barriers",
+        "kind": "uses",
+        "from": "cap-tide-forecasting"
+      },
+      {
+        "to": "ply-comune-venezia",
+        "kind": "delivers_with",
+        "from": "cap-tide-forecasting"
+      },
+      {
+        "to": "ply-comune-venezia",
+        "kind": "delivers_with",
+        "from": "cap-crowd-monitoring"
+      },
+      {
+        "to": "ply-comune-venezia",
+        "kind": "delivers_with",
+        "from": "proc-housing-enforcement"
+      },
+      {
+        "to": "ch-short-term-rentals",
+        "kind": "affects",
+        "from": "proc-housing-enforcement"
+      },
+      {
+        "to": "res-venetian-lagoon",
+        "kind": "checks",
+        "from": "ply-unesco-whc"
+      },
+      {
+        "to": "res-mose-barriers",
+        "kind": "affects",
+        "from": "ctx-relative-sea-level"
+      },
+      {
+        "to": "res-venetian-lagoon",
+        "kind": "affects",
+        "from": "ctx-relative-sea-level"
+      },
+      {
+        "to": "res-historic-center",
+        "kind": "affects",
+        "from": "ctx-carrying-capacity"
+      },
+      {
+        "to": "cust-historic-residents",
+        "kind": "affects",
+        "from": "ctx-carrying-capacity"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -3384,7 +3495,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:55:00.214Z",
+  "built_at": "2027-01-01T13:20:12.323Z",
   "implications": [
     {
       "id": "imp-012",
@@ -3875,7 +3986,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:italy-venice",
-    "checked_at": "2026-12-31T09:55:00.150Z",
+    "checked_at": "2027-01-01T13:20:12.277Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4991,12 +5102,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2011-02",
-          "event": "Yusuf, Georgakis and Nwagboso (Univ. of Wolverhampton) published an L-system plus genetic-algorithm method that generates and optimizes urban regeneration layouts (lot subdivision and building placement).",
-          "confidence": "medium",
+          "reached_on": "1999-06",
+          "event": "Richard Balling and colleagues at Brigham Young University used a genetic algorithm to generate and compare land-use and street-corridor plans for Provo, Utah, and published the work in the Journal of Urban Planning and Development.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.itcon.org/paper/2011/22",
-            "title": "Procedural lot generation for evolutionary urban layout optimization in urban regeneration decision support"
+            "url": "https://magazine.byu.edu/article/propagating-city-plans",
+            "title": "Propagating City Plans: A Genetic Approach to the Problems of Urban Growth"
           }
         },
         {
@@ -5137,23 +5248,13 @@
           }
         },
         {
-          "level": 7,
-          "reached_on": "2010",
-          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2018",
-          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
-          "confidence": "medium",
+          "reached_on": "2009-08-04",
+          "event": "4D View Solutions, a French maker of real-time 3D video capture systems, announced a partnership with EON Reality and said clients were already using its capture platforms, including to create virtual body doubles for film and advertising.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
+            "url": "https://eonreality.com/eon-reality-4d-view-solutions-put-real-people-virtual-3d-meetings/",
+            "title": "EON Reality and 4D View Solutions put Real People in Virtual 3D Meetings"
           }
         },
         {
@@ -5528,134 +5629,6 @@
         }
       ]
     },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
@@ -5663,6 +5636,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
       ]
     },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
@@ -5693,16 +5698,6 @@
           "level": 2,
           "reached_on": "1860",
           "event": "Meydenbauer wrote a memorandum to the Prussian state conservator von Quast formulating the first basic ideas of photogrammetry for documenting monuments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1867",
-          "event": "First tests of Meydenbauer's purpose-built measuring camera on a town church and terrain in Freyburg an der Unstrut.",
           "confidence": "medium",
           "source": {
             "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
@@ -6378,6 +6373,48 @@
         "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
         "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1990-01-26",
+          "event": "JPL researchers filed a patent reporting that repeat Seasat radar images of California's Imperial Valley revealed small surface height changes, attributed to swelling clays and checked against irrigation records.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US4975704",
+            "title": "US4975704A: Method for detecting surface motions and mapping small terrestrial or planetary surface deformations with synthetic aperture radar"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1997",
+          "event": "Massonnet, Holzer and Vadon used ERS-1 interferometry to map subsidence at the East Mesa geothermal field in California, in agreement with sparse levelling data.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.usgs.gov/publications/land-subsidence-caused-east-mesa-geothermal-field-california-observed-using-sar",
+            "title": "Land subsidence caused by the East Mesa geothermal field, California, observed using SAR interferometry"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998",
+          "event": "A USGS-led team produced satellite radar maps of land subsidence across the Antelope Valley groundwater basin in California and tested them against borehole extensometer data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.usgs.gov/publications/detection-aquifer-system-compaction-and-land-subsidence-using-interferometric",
+            "title": "Detection of aquifer system compaction and land subsidence using interferometric synthetic aperture radar, Antelope Valley, Mojave Desert, California"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2000",
+          "event": "Tele-Rilevamento Europa (TRE) was set up in Milan as a Politecnico di Milano spin-off to sell the PSInSAR ground motion measurement technique.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eomag.eu/tre-15-years-of-expertise-in-insar-technology/",
+            "title": "TRE: 15 years of expertise in InSAR technology"
+          }
+        }
       ]
     },
     "tech:storm-surge-barriers-e460334b-fb3a-4f2f-98ed-c0e0bf3e94a6": {
@@ -6397,6 +6434,16 @@
           "source": {
             "url": "https://www.stichtingblauwelijn.nl/tresor/andere-lijsten/stroband-van-veen-bij-na/",
             "title": "Stroband-Van Veen bij NA"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1956-09",
+          "event": "The US Army Waterways Experiment Station tested barrier plans with sluice gates and navigation openings in a scale model of Narragansett Bay, and the barriers sharply lowered the simulated hurricane tide at Providence.",
+          "confidence": "high",
+          "source": {
+            "url": "https://archive.org/stream/protectionofnarr00wate/protectionofnarr00wate_djvu.txt",
+            "title": "Protection of Narragansett Bay from hurricane tides: hydraulic model investigation, interim report (February 1957)"
           }
         },
         {
@@ -6477,12 +6524,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -6713,12 +6760,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -6824,41 +6871,40 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
+    },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
     }
   },
   "compare_finding": {
-    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "text": "Petra receives 49% fewer visitors than in 2019, Kyoto 17% more.",
     "line": "Visitors",
-    "since": 2023,
+    "since": 2019,
     "share": false,
     "maps": {
       "jordan-petra": {
-        "from": 1.155,
+        "from": 1.135,
         "to": 0.58255
       },
       "italy-venice": {
-        "from": 5.664611,
+        "from": 5.523283,
         "to": 5.858664999999999
       },
       "spain-barcelona": {
-        "from": 15.6,
+        "from": 16.1,
         "to": 16
       },
       "japan-kyoto": {
-        "from": 50.28,
+        "from": 53.52,
         "to": 62.79
       },
       "peru-machu-picchu": {
-        "from": 0.956,
+        "from": 1.585262,
         "to": 1.5423499999999999
-      },
-      "cambodia-angkor": {
-        "from": 0.7980689999999999,
-        "to": 0.955131
-      },
-      "ecuador-galapagos": {
-        "from": 0.32947499999999996,
-        "to": 0.290404
       }
     }
   }
